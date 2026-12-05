@@ -1,3 +1,5 @@
+press the link for live preview
+
 # PitchHub - Startup Pitch Platform
 
 A modern, feature-rich web application connecting startups with investors. Built with React, Vite, and Tailwind CSS.
